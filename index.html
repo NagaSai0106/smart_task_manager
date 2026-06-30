@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Task Manager</title>
+    
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Main Wrapper Container -->
+    <div class="container">
+
+        <!-- Header: App Title and Motivational Quote -->
+        <header>
+            <h1>Smart Task Manager</h1>
+            <p id="quote">Loading today's motivation...</p>
+        </header>
+
+        <!-- Task Input: Text Field and Add Button -->
+        <section class="task-input">
+            <input type="text" id="taskInput" placeholder="What needs to get done?">
+            <button id="addTaskBtn">+ Add task</button>
+        </section>
+
+        <!-- Filter Buttons: All / Pending / Done -->
+        <section class="filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="pending">Pending</button>
+            <button class="filter-btn" data-filter="completed">Done</button>
+        </section>
+
+        <!-- Task List: Dynamically populated by JavaScript -->
+        <section class="task-section">
+            <h2>Your tasks</h2>
+            <ul id="taskList">
+                <!-- Tasks will be inserted here by script.js -->
+            </ul>
+            <!-- Shown when no tasks match the current filter -->
+            <p id="emptyMessage">Nothing here yet — add a task above.</p>
+        </section>
+
+    </div>
+
+    
+    <script src="js/script.js"></script>
+
+</body>
+</html>

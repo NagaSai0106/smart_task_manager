@@ -1,0 +1,297 @@
+/* ===========================
+   Google Font - Inter
+=========================== */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap');
+
+/* ===========================
+   Global Reset & Base Styles
+=========================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+/* ===========================
+   Body - Full Page Layout
+=========================== */
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    /* Blue gradient background */
+    background: radial-gradient(circle, rgba(59, 130, 246, 1) 0%, rgba(148, 187, 233, 1) 100%);
+}
+
+/* ===========================
+   Main Container Card
+=========================== */
+.container {
+    width: 100%;
+    max-width: 700px;
+    background: white;
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+}
+
+/* ===========================
+   Header
+=========================== */
+header {
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+header h1 {
+    color: #1e293b;
+    font-size: 30px;
+    font-weight: 600;
+    letter-spacing: -0.5px;
+    margin-bottom: 10px;
+}
+
+/* Motivational quote below the title */
+#quote {
+    color: #94a3b8;
+    font-size: 13px;
+    font-style: italic;
+    line-height: 1.6;
+}
+
+/* ===========================
+   Task Input Section
+=========================== */
+.task-input {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 22px;
+}
+
+/* Text field */
+.task-input input {
+    flex: 1;
+    padding: 12px 16px;
+    font-size: 15px;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    outline: none;
+    color: #1e293b;
+    transition: border 0.2s;
+}
+
+/* Placeholder text color */
+.task-input input::placeholder {
+    color: #94a3b8;
+}
+
+/* Highlight border on focus */
+.task-input input:focus {
+    border-color: #3b82f6;
+}
+
+/* Add Task button */
+.task-input button {
+    padding: 12px 22px;
+    border: none;
+    background: #3b82f6;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+    transition: background 0.2s;
+}
+
+.task-input button:hover {
+    background: #2563eb;
+}
+
+/* ===========================
+   Filter Buttons
+=========================== */
+.filters {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 24px;
+}
+
+/* Default filter button style */
+.filter-btn {
+    padding: 8px 18px;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    cursor: pointer;
+    background: #f8fafc;
+    color: #64748b;
+    font-size: 13px;
+    font-weight: 500;
+    transition: all 0.2s;
+}
+
+.filter-btn:hover {
+    border-color: #94a3b8;
+    color: #1e293b;
+}
+
+/* Active/selected filter button */
+.filter-btn.active {
+    background: #3b82f6;
+    color: white;
+    border-color: #3b82f6;
+}
+
+/* ===========================
+   Task Section Heading
+=========================== */
+.task-section h2 {
+    margin-bottom: 16px;
+    color: #94a3b8;
+    font-size: 12px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+}
+
+/* ===========================
+   Task List
+=========================== */
+#taskList {
+    list-style: none;
+}
+
+/* ===========================
+   Individual Task Item
+=========================== */
+.task {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #f8fafc;
+    padding: 14px 16px;
+    margin-bottom: 10px;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    transition: border 0.2s;
+}
+
+/* Highlight border on hover */
+.task:hover {
+    border-color: #94a3b8;
+}
+
+/* ===========================
+   Task Text
+=========================== */
+.task-text {
+    font-size: 15px;
+    color: #1e293b;
+    word-break: break-word;
+}
+
+/* Strikethrough style for completed tasks */
+.completed {
+    text-decoration: line-through;
+    color: #94a3b8;
+}
+
+/* ===========================
+   Task Action Buttons
+=========================== */
+.task-buttons {
+    display: flex;
+    gap: 8px;
+    flex-shrink: 0;
+}
+
+/* Done button - green tint */
+.complete-btn {
+    border: 1px solid #86efac;
+    background: #f0fdf4;
+    color: #16a34a;
+    padding: 6px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 500;
+    transition: all 0.2s;
+}
+
+.complete-btn:hover {
+    background: #16a34a;
+    color: white;
+}
+
+/* Undo button - red tint */
+.delete-btn {
+    border: 1px solid #fca5a5;
+    background: #fff1f2;
+    color: #dc2626;
+    padding: 6px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 500;
+    transition: all 0.2s;
+}
+
+.delete-btn:hover {
+    background: #dc2626;
+    color: white;
+}
+.remove-btn {
+    border: 1px solid #cbd5e1;
+    background: #f8fafc;
+    color: #475569;
+    padding: 6px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 500;
+    transition: all 0.2s;
+}
+
+.remove-btn:hover {
+    background: #475569;
+    color: white;
+}
+/* ===========================
+   Empty State Message
+=========================== */
+#emptyMessage {
+    text-align: center;
+    color: #94a3b8;
+    margin-top: 32px;
+    font-size: 14px;
+}
+
+/* ===========================
+   Responsive - Tablet
+=========================== */
+@media(max-width: 768px) {
+    .container { padding: 25px; }
+    /* Stack input and button vertically */
+    .task-input { flex-direction: column; }
+    .task-input button { width: 100%; }
+    /* Stack task text and buttons vertically */
+    .task { flex-direction: column; align-items: flex-start; gap: 12px; }
+    .task-buttons { width: 100%; justify-content: flex-end; }
+    .filters { flex-wrap: wrap; }
+    header h1 { font-size: 26px; }
+}
+
+/* ===========================
+   Responsive - Mobile
+=========================== */
+@media(max-width: 480px) {
+    .container { padding: 20px; }
+    header h1 { font-size: 22px; }
+    .task-text { font-size: 14px; }
+    /* Each filter button takes equal width */
+    .filter-btn { flex: 1; }
+    .filters { flex-direction: column; }
+}
